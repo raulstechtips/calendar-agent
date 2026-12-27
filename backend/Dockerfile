@@ -1,12 +1,12 @@
 # Stage 1: Install dependencies
-FROM python:3.12-slim AS builder
-COPY --from=ghcr.io/astral-sh/uv:0.7 /uv /uvx /usr/local/bin/
+FROM python:3.15-slim AS builder
+COPY --from=ghcr.io/astral-sh/uv:0.14 /uv /uvx /usr/local/bin/
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-install-project --no-dev
 
 # Stage 2: Base runner
-FROM python:3.12-slim AS base
+FROM python:3.15-slim AS base
 WORKDIR /app
 
 RUN groupadd --system --gid 1001 appgroup && \
