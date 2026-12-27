@@ -10,7 +10,7 @@ dependencies = [
     "langgraph==1.1.2",
     "langgraph-prebuilt==1.0.8",
     "langchain-core==1.2.19",
-    "langchain-openai==1.1.11",
+    "langchain-openai==1.1.14",
     "langchain-google-community[calendar]==3.0.5",
     "azure-search-documents==11.6.0",
     "azure-ai-contentsafety==1.0.0",
